@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 936 1100' width='936' height='1100'>
+<defs><linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7cc4f0'/><stop offset='1' stop-color='#d8f0ff'/></linearGradient></defs>
+<rect width='936' height='1100' fill='url(#sky)'/><circle cx='740' cy='180' r='80' fill='#fff3c4'/>
+<path d='M0 640l180-200 140 120 160-220 200 260 120-110 136 150v560H0z' fill='#7fa38a'/>
+<path d='M0 760l220-130 200 90 220-150 296 200v330H0z' fill='#5c8a6a'/>
+<path d='M168 1100c10-250 120-360 300-360s290 110 300 360z' fill='#f2c230'/>
+<path d='M290 790v310M646 790v310' stroke='#3a3f4b' stroke-width='44'/>
+<rect x='413' y='640' width='110' height='120' rx='36' fill='#d9a77d'/>
+<ellipse cx='468' cy='520' rx='160' ry='175' fill='#e3b088'/>
+<path d='M268 430c30-120 120-160 200-160s170 40 200 160z' fill='#cfe3f2'/><rect x='238' y='420' width='460' height='40' rx='20' fill='#b6d2e8'/>
+<circle cx='410' cy='540' r='12' fill='#2b2420'/><circle cx='526' cy='540' r='12' fill='#2b2420'/>
+<path d='M420 610q48 34 96 0' fill='none' stroke='#9a5a35' stroke-width='11' stroke-linecap='round'/>
+<text x='468' y='90' text-anchor='middle' font-family='JetBrains Mono, Menlo, monospace' font-size='28' fill='#1d5c7a'>// sample photo</text>
+</svg>

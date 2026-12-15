@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 1000' width='1600' height='1000'>
+<rect width='1600' height='1000' fill='#0d1117'/>
+<rect width='1600' height='64' fill='#161b22'/><circle cx='36' cy='32' r='9' fill='#ff5f57'/><circle cx='64' cy='32' r='9' fill='#febc2e'/><circle cx='92' cy='32' r='9' fill='#28c840'/>
+<rect x='420' y='16' width='760' height='32' rx='16' fill='#0d1117'/><text x='800' y='39' text-anchor='middle' font-family='JetBrains Mono, Menlo, monospace' font-size='18' fill='#8b949e'>example.com/portfolio-v1</text>
+<g fill='#e6edf3'><text x='80' y='170' font-family='DM Sans, Helvetica, Arial, sans-serif' font-size='56' font-weight='700'>Portfolio v1</text><text x='80' y='220' font-family='JetBrains Mono, Menlo, monospace' font-size='22' fill='#8b949e'>selected work · 2024</text><rect x='80' y='260' width='460' height='310' rx='20' fill='#a371f7' opacity='0.40'/><rect x='570' y='260' width='460' height='310' rx='20' fill='#58a6ff' opacity='0.75'/><rect x='1060' y='260' width='460' height='310' rx='20' fill='#f0883e' opacity='0.66'/><rect x='80' y='600' width='460' height='310' rx='20' fill='#3fb950' opacity='0.74'/><rect x='570' y='600' width='460' height='310' rx='20' fill='#db61a2' opacity='0.63'/><rect x='1060' y='600' width='460' height='310' rx='20' fill='#e3b341' opacity='0.84'/></g>
+<rect x='1390' y='946' width='190' height='34' rx='17' fill='#a371f7' opacity='.9'/><text x='1485' y='969' text-anchor='middle' font-family='JetBrains Mono, Menlo, monospace' font-size='16' fill='#fff'>sample screen</text>
+</svg>
